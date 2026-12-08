@@ -9,7 +9,6 @@ PC installed with SCILAB.
 
 ## PROGRAM (Linear Convolution): 
 
-// Linear Convolution
 
 ## PROGRAM (Circular Convolution): 
 
